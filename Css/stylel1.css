@@ -1,0 +1,117 @@
+/* div{
+   background-color:blue;
+   text-align: start;
+}
+/* .heading{
+    color:red;
+} */
+/* h1{
+    text-decoration: rebeccapurple wavy underline;
+    font-weight: 100;
+    font-family: cursive;
+}
+h2,h3{
+    color:red;
+    text-decoration: line-through;
+ }
+ button{
+    background-color: green;
+}
+
+a{
+    text-decoration: none;
+} */
+/* mdn is a free resource site that i should explore */
+
+/* h1{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: purple wavy underline;
+}
+button{
+    background-color: orange;
+    font-size: 20px;
+    padding: center;
+    border-radius: 25px;
+    /* cursor: pointer; 
+    border: rgb(7, 7, 7) 2px solid;
+    border-style: beveled;
+    height: 50px;
+    width: 100px;
+    cursor: ;
+    
+
+}
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 10px;
+}
+div{
+    text-align: justify;
+    width: 600px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    
+} */
+/* body{
+    background-color: pink;
+}
+#rectangle{
+    height: 300px;
+    width: 100px;
+    background-color: rgb(27, 37, 227);
+    padding: 20px;
+    border: 5px solid black;
+    
+}
+
+#circle1{
+    background-color: rgb(234, 8, 8);
+    padding: 45px;
+    border-radius: 100%;
+}
+#circle2{
+    background-color: rgb(215, 238, 10);
+    padding: 45px;
+    border-radius: 100%;
+}
+#circle3{
+    background-color: rgb(8, 234, 12);
+    padding: 45px;
+    border-radius: 100%;
+}
+#circle1, #circle2, #circle3{
+    padding: 45px;
+    border-radius: 50%;
+    border: 3px solid black;
+}
+#pole{
+    height:250px;
+    width:20px;
+    background-color: brown;
+    margin-left: 60px;
+    border: 3px solid black;
+} */
+*{
+    padding:0;
+    margin:0;
+    color:white;
+}
+#navbar{
+    height:60px;
+    background-color: #0f1111
+}
+button{
+    background-color: #f08804;
+}
+#logo{
+    color: yellow;
+    font-size: 25px;
+}
+a{
+    margin-right: 200px;
+    text-decoration: none;
+}
+    

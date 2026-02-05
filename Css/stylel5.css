@@ -1,0 +1,40 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(19, 4, 116);
+    color: rgb(0, 0, 0);
+    border: 2px solid black;
+    position: relative;
+    /* margin-left: 50%;
+    margin-top: 50px; */
+    /* transition: all;
+    transition-duration: 0.6s;
+    font-style: italic; 
+    transition-timing-function: ease-in-out; */
+    /* animation-name: animation1;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; */
+    /* animation shorthand: name 2s(duration) linear 3s(delay) infinite(count) normal(direction) */
+    animation: animation1 2s linear 3s infinite alternate;
+}
+@keyframes animation1{
+    from{left: 0px;}
+    to {left: 200px;}
+
+}
+div:hover{
+/* background-color: rgb(2, 86, 26);
+    cursor: pointer;
+    color: rgb(210, 70, 138);
+    font-size: 20px;
+    transform: scale(2) ;
+    transform: rotate(180deg);
+    transform: translateX(600px);  
+    transform: skew is use to pull the the object*/
+}
+/* div:active{
+    background-color: rgb(14, 3, 87);
+    color: white;
+} */
+ 

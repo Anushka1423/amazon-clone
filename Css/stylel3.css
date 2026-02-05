@@ -1,0 +1,10 @@
+div{
+    position: fixed;
+    right: 0px;
+    color: aliceblue;
+    height: 100px;
+    width: 100px;
+    background-image: url('galaxy.jpg') ;
+    background-size: cover;
+
+}
